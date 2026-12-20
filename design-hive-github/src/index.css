@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', sans-serif;
+    background-color: #111315;
+    color: #F4F4EF;
+  }
+  [dir="rtl"] body {
+    font-family: 'IBM Plex Sans Arabic', 'Inter', sans-serif;
+  }
+}
